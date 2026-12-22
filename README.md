@@ -51,7 +51,7 @@
 ### 📫 Reach Me
 
 <p align="center">
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="email"></a>
+  <a href="mailto:wangyafei.0209@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="email"></a>
   <a href="https://YOUR_SITE"><img src="https://img.shields.io/badge/Blog-000000?style=for-the-badge&logo=aboutdotme&logoColor=white" alt="blog"></a>
   <img src="https://komarev.com/ghpvc/?username=feifei0209&style=for-the-badge&color=1f6feb" alt="profile views">
 </p>
